@@ -113,7 +113,7 @@ export const projects = [
       {
         name: 'Who Wins It? Predictor',
         description:
-          'Projected final points = current points + (points per game × games left). Simple, transparent maths with no black-box AI, refreshed after every update.',
+          'Projected final points = current points + (points per game × games left). Refreshed after every update.',
       },
       {
         name: 'Golden Boot Race',

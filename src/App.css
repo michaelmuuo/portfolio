@@ -396,11 +396,22 @@
         }
 
         .certs__link {
-          font-size: 0.8rem;
-          padding: 8px 14px;
-          white-space: nowrap;
-          text-decoration: none;
-        }
+          display: inline-flex;
+          align-items: center;
+          justify-content: center;
+          width: 80px;
+          height: 32px;
+          padding: 0;
+          border-radius: 6px;
+          }
+
+.certs__link-icon {
+  transition: transform 0.2s ease;
+}
+
+.certs__link:hover .certs__link-icon {
+  transform: translateX(3px);
+}
 
         /* ---------- projects (paste into your stylesheet, e.g. above the contact section) ---------- */
 
@@ -608,8 +619,13 @@
             flex-direction: column;
             align-items: flex-start;
           }
+          .pipeline__step {
+            flex-direction: column;
+            align-items: flex-start;
+          }
           .pipeline__arrow {
-            display: none;
+            display: inline-block;
+            transform: rotate(90deg); /* → becomes ↓ */
           }
         }
 
